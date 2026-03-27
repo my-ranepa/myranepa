@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет студента - РАНХиГС</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-personal">
+    <header class="main-header">
+        <div class="header-center">
+            <a href="personal.html" class="logo"><img src="images/logo.png" alt="Президентская академия"></a>
+            <div class="search-bar">
+                <input type="search" placeholder="Поиск..." class="search-input">
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="personal.html" class="active">Главная</a>
+                <a href="documents.html">Мои документы</a>
+                <a href="grades.html">Мое образование</a>
+                <a href="#">Моя Академия</a>
+                <a href="#">Мои финансы</a>
+                <a href="#">Агрегатор ИИ</a>
+                <a href="#">Тех поддержка</a>
+                <a href="#">Опросы и обратная связь</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h1>Мои профиль</h1>
+            <section class="card profile-card">
+                <div class="profile-center">
+                    <div class="photo-circle">
+                        <img id="profile-photo" src="images/profile.png" alt="Фото студента" class="profile-photo">
+                        <span id="photo-placeholder" class="photo-placeholder" hidden>Нет фото</span>
+                    </div>
+                    <p class="profile-fio">Воронков Иван Андреевич</p>
+                </div>
+                <div class="personal-tabs">
+                    <span class="personal-tab active">Личная информация</span>
+                </div>
+            </section>
+            <section class="card">
+                <h2 class="section-title">Мои данные</h2>
+                <div class="my-data-rows">
+                    <div class="data-row">
+                        <div class="data-cell"><span class="data-label">Дата рождения</span><span class="data-value">26.01.2003</span></div>
+                        <div class="data-cell"><span class="data-label">Место рождения</span><span class="data-value">г. Новосибирск Новосибирская область</span></div>
+                        <div class="data-cell"><span class="data-label">Страна рождения</span><span class="data-value">-</span></div>
+                    </div>
+                    <div class="data-row">
+                        <div class="data-cell"><span class="data-label">СНИЛС</span><span class="data-value">16538751600</span></div>
+                        <div class="data-cell"><span class="data-label">ИНН</span><span class="data-value">-</span></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
